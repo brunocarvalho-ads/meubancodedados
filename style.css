@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    color: #00ff00;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.conteudo {
+    background-color: #111111;
+    padding: 50px;
+    margin: 100px auto;
+    border-radius: 50px;
+    max-width: 800px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+#preco {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#produto {
+    color: #00ff00;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #00ff00;
+    color: #000000;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #00cc00;
+}
